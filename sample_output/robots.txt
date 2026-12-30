@@ -1,0 +1,4 @@
+# Holiday mode: keep robots.txt as-is. The 503 + Retry-After
+# response tells search engines to retry after the window;
+# a blanket disallow-all here can de-index pages instead.
+User-agent: *
